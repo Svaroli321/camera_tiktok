@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>JL PROTEC 4K 8MP Câmera de Segurança 2 Lentes Com Audio e Microfone Câmera 360 Graus Wifi</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="icon" class="logo_top" href="imagem_shop-removebg-preview.png" type="image/png">
+
+  <style>
+    /* ——————————— MOBILE‑FIRST, SEM FRAMEWORKS ——————————— */
+    :root{
+      --bg:#ffffff;--text:#111827;--muted:#6b7280;--line:#e5e7eb;--card:#ffffff;--shadow:0 6px 20px rgba(17,24,39,.08);
+      --brand:#f5506d;--brand-600:#e11d48;--accent:#111827;--yellow:#f59e0b;--badge:#F87416
+    }
+   
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html,body{
+      height:100%;
+      overflow-x: hidden;
+    }
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.45;
+      padding-bottom: 70px;
+    }
+    .container{
+      width:100%;
+      max-width:640px;
+      margin:0 auto;
+      padding:0 12px
+    }
+    .hidden{display:none}
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:14px;
+      box-shadow:var(--shadow)
+    }
+    .btn{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      height:44px;
+      border-radius:8px;
+      font-weight:800;
+      border: none;
+      text-decoration: none;
+    }
+    .btn-primary{
+      background-color: #e01c46;
+      color:#fff;
+      font-size: 14px;
+    }
+    .btn-primary:active{
+      transform:translateY(1px);
+      background: var(--brand-600);
+    }
+    .row{
+      display:flex;
+      gap:10px;
+      align-items:center
+    }
+    .space{height:10px}
+    .divider{
+      height:8px;
+      background:#f3f4f6;
+      margin:16px 0
+    }
+
+    /* Header */
+    header{
+      position:sticky;
+      top:0;
+      z-index:50;
+      background:#fff;
+      border-bottom:1px solid var(--line)
+    }
+    header .bar{
+      height:52px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between
+    }
+    header .icon{
+      width:40px;
+      height:40px;
+      border-radius:999px;
+      background:#f3f4f6;
+      display:grid;
+      place-items:center
+    }
+
+    /* Galeria */
+    .hero{
+      position:relative;
+      border-radius:16px;
+      overflow:hidden;
+      background:#f8fafc;
+      height:56vh;
+      min-height:300px
+    }
+    .hero img{
+      width:100%;
+      height:100%;
+      object-fit:contain
+    }
+    .dots{
+      position:absolute;
+      left:50%;
+      bottom:10px;
+      transform:translateX(-50%);
+      display:flex;
+      gap:6px
+    }
+    .dot{
+      width:6px;
+      height:6px;
+      border-radius:999px;
+      background:#e5e7eb
+    }
+    .dot.active{background:#111827}
+
+    /* Preço / Oferta */
+    .badge{
+      background:var(--badge);
+      color:#fff;
+      border-radius:12px 12px 0 0;
+      padding:14px
+    }
+    .badge h3{
+      margin:0;
+      font-size:24px
+    }
+    .badge small{opacity:.95}
+    .price-card{padding:14px}
+    .rating i{color:var(--yellow)}
+    .chips{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px
+    }
+    .chip{
+      border:1px solid var(--line);
+      border-radius:10px;
+      padding:7px 10px;
+      color:#374151;
+      font-weight:600;
+      font-size:13px
+    }
+
+    /* Selo linha scroll - AGORA UM ABAIXO DO OUTRO */
+    .trust-items{
+      display:flex;
+      flex-direction:column;
+      gap:10px
+    }
+    .trust-item{
+      display:flex;
+      gap:10px;
+      padding:12px;
+      border:1px solid var(--line);
+      border-radius:12px;
+      background:#fff
+    }
+    .trust-item i{font-size:18px}
+
+    /* Reviews */
+    .review{padding:14px}
+    .review header{position:static;border:0}
+    .avatar{
+      width:42px;
+      height:42px;
+      border-radius:999px;
+      object-fit:cover
+    }
+    .review-images{
+      display:flex;
+      gap:8px;
+      margin-top:12px;
+      overflow-x:auto;
+      padding-bottom:8px
+    }
+    .review-image{
+      width:80px;
+      height:80px;
+      border-radius:8px;
+      object-fit:cover;
+      flex-shrink:0
+    }
+
+    /* Descrição / Prosa */
+    .prose h2{margin:0 0 8px 0}
+    .prose h3{margin:14px 0 6px 0;font-size:16px}
+    .prose p{margin:0 0 8px 0;color:#374151}
+
+    /* FAQ */
+    details{
+      border:1px solid var(--line);
+      border-radius:12px
+    }
+    summary{
+      padding:14px;
+      cursor:pointer;
+      font-weight:700
+    }
+    details>div{
+      padding:0 14px 14px 14px;
+      color:#374151
+    }
+
+    /* BOTÃO FIXO - CORRIGIDO PARA NÃO SAIR DA TELA */
+    .dock{
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1000;
+      background: white;
+      border-top: 1px solid #e5e7eb;
+      padding: 8px 12px;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    }
+    .dock-container{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 640px;
+      margin: 0 auto;
+      gap: 8px;
+    }
+    .dock-options{
+      display: flex;
+      flex: 1;
+      gap: 0;
+      min-width: 0;
+    }
+    .dock-option{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 6px;
+      color: #6b7280;
+      font-size: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      flex: 1;
+      min-width: 0;
+    }
+    .dock-option i{
+      font-size: 16px;
+      margin-bottom: 2px;
+    }
+    .dock-option.active{
+      color: var(--brand);
+    }
+    .dock-option span{
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+      text-align: center;
+    }
+    .dock .btn{
+      height: 40px;
+      min-width: 110px;
+      font-size: 13px;
+      flex-shrink: 0;
+      padding: 0 12px;
+    }
+
+    /* Botão seguir */
+    .follow-btn{
+      background:#f5506d;
+      color:white;
+      border:none;
+      border-radius:8px;
+      padding:6px 12px;
+      font-size:12px;
+      font-weight:600;
+      cursor:pointer
+    }
+
+    /* Desktop (aperfeiçoa grid) */
+    @media (min-width:768px){
+      .grid-2{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:14px
+      }
+      .hero{height:48vh}
+    }
+
+    /* Mobile específico */
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 10px;
+      }
+      .dock {
+        padding: 6px 10px;
+      }
+      .dock-option {
+        padding: 4px 4px;
+        font-size: 9px;
+      }
+      .dock-option i {
+        font-size: 14px;
+      }
+      .dock .btn {
+        min-width: 100px;
+        font-size: 12px;
+        height: 38px;
+      }
+    }
+
+    /* Ajustes para telas muito pequenas */
+    @media (max-width: 360px) {
+      .dock-option span {
+        font-size: 8px;
+      }
+      .dock .btn {
+        min-width: 90px;
+        font-size: 11px;
+        height: 36px;
+      }
+      .dock-container {
+        gap: 6px;
+      }
+    }
+  </style>
+
+  <!-- TikTok Pixel Code Start -->
+
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container bar">
+      <div class="row">
+        <span class="icon" aria-label="Voltar"><i class="fa-solid fa-chevron-left"></i></span>
+        <small style="color:var(--muted)">Loja › Áudio › Câmera</small>
+      </div>
+      <div class="row">
+        <span class="icon"><i class="fa-solid fa-share-nodes"></i></span>
+        <span class="icon"><i class="fa-solid fa-cart-shopping"></i></span>
+        <span class="icon"><i class="fa-solid fa-ellipsis"></i></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO + PREÇO (MOBILE-FIRST empilhado) -->
+  <section class="container" style="padding:12px 12px 0 12px">
+    <div class="grid-2">
+      <!-- Galeria com slider -->
+      <div class="card hero" id="galeria">
+        <img id="hero" src="c1.webp" alt="JBL PartyBox"/>
+        <div class="dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+          <span class="dot" data-index="3"></span>
+          <span class="dot" data-index="4"></span>
+        </div>
+      </div>
+
+      <!-- Preço -->
+      <aside class="card" style="overflow:hidden">
+        <div class="badge">
+          <h3>R$ 79,97 <i class="fa-solid fa-gift"></i></h3>
+          <small>De <s>R$ 129,97</s> • Economize 47% - OFF</small>
+          <div class="row" style="margin-top:8px">
+            <small style="background:rgba(255,255,255,.2);padding:4px 8px;border-radius:8px">TERMINA EM <b id="timer">50:55</b></small>
+            <i class="fa-solid fa-circle" style="font-size:8px;opacity:.85"></i>
+          </div>
+        </div>
+        <div class="price-card">
+         
+          <!-- CORREÇÃO: "Primo" para "Promo" -->
+          <h1 style="margin:0 0 6px 0;font:800 17px/1.2 system-ui">Promoção do Mês</h1>
+          <h2 style="margin:0 0 4px 0;font:700 16px/1.2 system-ui">JL PROTEC 4K 8MP Câmera de Segurança</h2>
+          <h3 style="margin:0 0 4px 0;font:600 15px/1.2 system-ui;color:#6b7280">2 Lentes Com Audio e </h3>
+          <h3 style="margin:0 0 12px 0;font:600 15px/1.2 system-ui;color:#6b7280">Microfone Câmera 360 Graus Wifi</h3>
+          
+          <div class="row" style="color:#4b5563;font-weight:700">
+            <span class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+            </span>
+            <small><strong>4.7</strong> (207) • +14 mil vendidos</small>
+          </div>
+          
+          <div class="space"></div>
+          
+          <div>
+            <h4 style="margin:0 0 6px 0;font:700 15px system-ui">Monocristalino</h4>
+          </div>
+          
+          <div class="chips">
+            <!-- <span class="chip"><i class="fa-solid fa-bolt"></i> 110v/220v</span> -->
+            <span class="chip"><i class="fa-solid fa-truck-fast"></i> Frete grátis</span>
+            <span class="chip"><i class="fa-solid fa-rotate-left"></i> Devolução até  15 dias</span>
+          </div>
+          <div class="space"></div>
+          <a class="btn btn-primary" href="https://pay.shopeletros.info/pay/c7885c04-1c75-47af-8198-fecd6b97e8e0">COMPRAR AGORA</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SELINHOS UM ABAIXO DO OUTRO -->
+  <section class="container">
+    <div class="trust-items">
+      <div class="trust-item">
+        <i class="fa-solid fa-truck-fast" style="color:#16a34a"></i>
+        <div>
+          <b>Frete grátis</b><br>
+          <small class="muted">Entrega expressa em todo Brasil. Receba seu produto em até 15 dias úteis com código de rastreamento completo.</small>
+        </div>
+      </div>
+      <div class="trust-item">
+        <i class="fa-solid fa-rotate-left" style="color:#f59e0b"></i>
+        <div>
+          <b>Devolução grátis até 15 dias</b><br>
+          <small class="muted">Não gostou? Devolvemos seu dinheiro sem burocracia. Frete de retorno gratuito e reembolso rápido garantido.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- AVALIAÇÕES (compacto) - TODAS AS AVALIAÇÕES ADICIONADAS -->
+  <section class="container" id="reviews">
+    <div class="row" style="justify-content:space-between;margin-bottom:6px">
+      <h2 style="margin:0;font:800 18px system-ui">Avaliações dos clientes <span style="color:#6b7280;font-weight:600">(491)</span></h2>
+      <a href="#" style="font-weight:800;color:#2563eb;text-decoration:none">Ver todas</a>
+    </div>
+    
+    <!-- Carlos Silva -->
+    <article class="card review">
+      <div class="row" style="gap:12px">
+        <img class="avatar" src="Captura de tela 2026-01-18 024124.png" alt="Carla"/>
+        <div>
+          <b>Carla Silva</b> <span class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+          <div style="color:#9ca3af;font-weight:700;font-size:12px">São Paulo, SP</div>
+        </div>
+      </div>
+      <p style="margin:8px 0 0 0;color:#374151">Meu esposo  amou, psegurança de qualidade boa</p>
+      <div class="review-images">
+        <img class="review-image" src="cccc.webp" alt="Feedback 1">
+        <img class="review-image" src="cc.webp" alt="Feedback 1">
+      </div>
+    </article>
+    
+    <div class="space"></div>
+    
+    <!-- Beatriz Lima -->
+    <article class="card review">
+      <div class="row" style="gap:12px">
+        <img class="avatar" src="Captura de tela 2026-01-18 024201.png" alt="Beatriz"/>
+        <div>
+          <b>Beatriz Lima</b> <span class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></span>
+          <div style="color:#9ca3af;font-weight:700;font-size:12px">Rio de Janeiro, RJ</div>
+        </div>
+      </div>
+      <p style="margin:8px 0 0 0;color:#374151">Valeu muito a pena, achei otimo o custo</p>
+      <div class="review-images">
+        <img class="review-image" src="3.1.webp" alt="Feedback 3">
+        <img class="review-image" src="3.2.webp" alt="Feedback 3">
+      </div>
+    </article>
+
+    <div class="space"></div>
+    
+    <!-- Pedro Raúl -->
+    <article class="card review">
+      <div class="row" style="gap:12px">
+        <img class="avatar" src="Captura de tela 2026-01-18 024144.png" alt="Pedro"/>
+        <div>
+          <b>Pedro Raúl</b> <span class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+          <div style="color:#9ca3af;font-weight:700;font-size:12px">Belo Horizonte, MG</div>
+        </div>
+      </div>
+      <p style="margin:8px 0 0 0;color:#374151">Comprei sexta é chegou ontem não me arrependo, muito bom!</p>
+      <div class="review-images">
+         <img class="review-image" src="br-11134103-81z1k-mifykhji69kzed.webp" alt="Feedback 9">
+          <img class="review-image" src="br-11134103-81z1k-mifykhji4v0jd4.webp" alt="Feedback 9">
+      </div>
+    </article>
+
+    <div class="space"></div>
+    
+    <!-- Pietra Santos -->
+    <article class="card review">
+      <div class="row" style="gap:12px">
+        <img class="avatar" src="c1.webp" alt="Pietra"/>
+        <div>
+          <b>Pietra Santos</b> <span class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></span>
+          <div style="color:#9ca3af;font-weight:700;font-size:12px">Salvador, BA</div>
+        </div>
+      </div>
+      <p style="margin:8px 0 0 0;color:#374151">Produto de qualidae</p>
+      <div class="review-images">
+        <img class="review-image" src="com1.webp" alt="Feedback 9">
+         <img class="review-image" src="com2.webp" alt="Feedback 9">
+          
+      </div>
+    </article>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- DESCRIÇÃO -->
+  <section class="container prose">
+    <div class="row" style="gap:10px;margin-bottom:8px;justify-content:space-between">
+      <div class="row" style="gap:10px">
+        <img src="c1.webp" alt="" style="width:40px;height:40px;object-fit:contain"/>
+        <div>
+          <b>Luminária Solar com Câmera Integrada</b><br>
+          <small style="color:#9ca3af">1207 produtos</small>
+        </div>
+      </div>
+      <button class="follow-btn">Seguir</button>
+    </div>
+    <div class="card" style="padding:14px">
+      <h2>Descrição do produto</h2>
+      <h3>Desenvolvida para oferecer monitoramento completo e eficiente, esta câmera Wi-Fi possui lente dupla, alarme com luz policial, detecção humana e rastreamento automático. A visualização no aplicativo é feita por meio de duas telas: uma da lente fixa e outra da câmera PTZ (Pan-Tilt-Zoom), garantindo cobertura ampla e detalhada.
+
+</h3>
+
+
+    
+
+
+        <h3> ESCOLHA O MODELO QUE DESEJA ANTES DE EFETUAR A COMPRA:</h3>
+
+        <h3>6MP-4G (App V3) ➜ Conecta por chip</h3>
+
+        <h3>6MP-Wi-Fi (App V3) ➜ Conecta apenas por Wi-Fi</h3>
+
+        <h3>8MP (App iCSee) ➜ Wi-Fi ou cabo LAN</h3>
+        
+        <h3>Todas aceitam microsd de até 128gb para armazenamento das gravações</h3>
+
+        <h3>Lente Dupla : Imagens nítidas e detalhadas, a lente fixa possui 5MP e a camera movel possui 3MP, totalizando 8MP.
+
+Visão Noturna Colorida e Modo Inteligente: Monitora com luz dupla para melhor visualização em baixa luminosidade e oferece três modos de visão noturna.</h3>
+
+        <h3>Áudio Bidirecional: Comunicação em tempo real com microfone e alto-falantes embutidos.
+
+Alarme de Luz Policial: Luzes LED acionadas automaticamente ou manualmente, aumentando a segurança.
+
+Rotação e Rastreamento: A câmera PTZ gira quase 360° enquanto a lente fixa complementa a vigilância.
+
+Monitoramento Remoto e Notificações: Controle via celular pelo aplicativo ICSEE ou V3 (depende do modelo que escolher) e alertas em tempo real ao detectar movimento humano.</h3>
+
+        <h3>Conectividade e Armazenamento:</h3>
+        
+         <h3>Wi-Fi 2.4GHz, 4G ou Cabo LAN: Fácil configuração e compatível com redes 2.4GHz. (Não suporta 5GHz).
+
+Armazenamento Flexível: Gravação contínua em cartão SD de até 128GB ou na nuvem. </h3>
+
+          <h3>Resistência e Usabilidade: </h3>
+
+           <h3>Classificação IP66: Resistente à água e ideal para ambientes externos ou internos. (apenas a camera é a prova d'agua, a fonte que acompanha o produto não é)
+
+Compatibilidade: Acessível pelo celular, tablet ou computador, com possibilidade de compartilhamento de vídeo.
+
+Operação Simples: Gerencie notificações, alarmes e configurações diretamente pelo app. </h3>
+
+            <h3>Conteúdo da Embalagem: </h3>
+         
+            <h3>1x Câmera Wi-Fi 8MP (5MP na fixa e 3MP na movel)</h3>
+
+            <h3>1x Fonte de Alimentação ( a fonte não é a prova d'agua, precisa estar bem protegida na instalação)
+
+1x Kit de Parafusos</h3>
+
+            <h3>Ideal para quem busca segurança e praticidade, esta câmera é perfeita para monitorar residências ou empresas, oferecendo tecnologia avançada e recursos inteligentes.</h3>
+
+            
+          
+      
+         
+
+       
+
+
+
+       <h4>FABRICANTE: SHANTOU CHENGHAI QIZHI INTELLIGENT TECHNOLOGY CO.,</h4>
+
+      <p>ENVIO:   São Paulo</p>
+
+    
+    </div>
+  </section>
+  <style>
+.aviso-destaque {
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.aviso-destaque .texto {
+  font-size: 13.5px;
+  color: #7c2d12;
+  line-height: 1.4;
+}
+
+.aviso-destaque .texto strong {
+  color: #9a3412;
+}
+
+.btn-chamativo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(234, 88, 12, 0.35);
+  animation: pulse 1.6s infinite;
+  transition: transform 0.2s;
+}
+
+.btn-chamativo:hover {
+  transform: scale(1.05);
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(234, 88, 12, 0.5); }
+  70% { box-shadow: 0 0 0 10px rgba(234, 88, 12, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(234, 88, 12, 0); }
+}
+
+.btn-chamativo svg {
+  width: 16px;
+  height: 16px;
+}
+</style>
+
+<div class="aviso-destaque">
+  <div class="texto">
+    <strong>Atenção:</strong> Caso tenha qualquer problema com seu pedido,
+    utilize nosso canal oficial de reclamações.
+  </div>
+
+  <a href="reclamação.html" class="btn-chamativo">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+        d="M12 9v2m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+    </svg>
+    Reclamar
+  </a>
+</div>
+
+
+  <!-- BOTÃO FIXO - CORRIGIDO PARA NÃO SAIR DA TELA -->
+  <nav class="dock">
+    <div class="dock-container">
+      <div class="dock-options">
+        <a href="#" class="dock-option">
+          <i class="fa-solid fa-store"></i>
+          <span>Loja</span>
+        </a>
+        <a href="#" class="dock-option">
+          <i class="fa-regular fa-comment"></i>
+          <span>Bater papo</span>
+        </a>
+        <a href="#reviews" class="dock-option active">
+          <i class="fa-regular fa-star"></i>
+          <span>Avaliações do produto</span>
+        </a>
+      </div>
+      <a id="comprar" class="btn btn-primary" href="https://pay.shopeletros.info/pay/c7885c04-1c75-47af-8198-fecd6b97e8e0">COMPRAR AGORA</a>
+    </div>
+  </nav>
+
+  <script>
+    // Contagem regressiva (50:55)
+    (function(){
+      const el=document.getElementById('timer');if(!el) return;const end=Date.now()+(50*60+55)*1000;function t(){const s=Math.max(0,Math.floor((end-Date.now())/1000));const m=String(Math.floor(s/60)).padStart(2,'0');const r=String(s%60).padStart(2,'0');el.textContent=m+':'+r;if(s>0) requestAnimationFrame(t)}t()})();
+
+    // Galeria: slider com as 5 imagens
+    const imgs=[
+      'c1.webp',
+      'c2.webp',
+      'c3.webp',
+      'c4.webp',
+      'c5.webp',
+    ];
+    const hero=document.getElementById('hero');
+    const dots=document.querySelectorAll('.dot');
+    let i=0; 
+    
+    function set(n){
+      i=n;
+      hero.src=imgs[i];
+      dots.forEach((d,k)=>d.classList.toggle('active',k===i));
+    }
+    
+    // Trocar imagem ao clicar na galeria
+    document.getElementById('galeria').addEventListener('click',()=>set((i+1)%imgs.length));
+    
+    // Trocar imagem ao clicar nos dots
+    dots.forEach(dot => {
+      dot.addEventListener('click', (e) => {
+        e.stopPropagation();
+        set(parseInt(e.target.getAttribute('data-index')));
+      });
+    });
+    
+    // Auto-slide a cada 5 segundos
+    setInterval(() => set((i+1)%imgs.length), 5000);
+  </script>
+</body>
+</html>
